@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold My Neuron uploader</title>
+<meta name="description" content="A small tool that uploads finished videos to the Hold My Neuron YouTube channel.">
+<style>
+:root{--ink:#1d2430;--mute:#5b6472;--bg:#fbf8f3;--line:#e6dfd3;--link:#a63a5b}
+@media (prefers-color-scheme:dark){:root{--ink:#eeeae2;--mute:#a9adb6;--bg:#171a20;--line:#30353f;--link:#ff9db8}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:34px;line-height:1.15;margin:0 0 12px}h2{font-size:20px;margin:36px 0 6px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}a{color:var(--link)}
+.mute{color:var(--mute)}footer{border-top:1px solid var(--line);margin-top:44px;padding-top:16px;font-size:15px}
+img{width:112px;height:112px;border-radius:50%;display:block;margin:0 0 22px}
+</style>
+</head>
+<body>
+<main>
+<img src="logo.png" alt="Hold My Neuron logo, a cartoon neuron">
+<h1>Hold My Neuron uploader</h1>
+<p>A small private tool that uploads finished short videos to one YouTube channel, <a href="https://www.youtube.com/@HoldMyNeuron">Hold My Neuron</a>.</p>
+<h2>What it does</h2>
+<ul>
+<li>Checks that it is signed in to the Hold My Neuron channel, and stops if it is any other channel.</li>
+<li>Uploads a video file with its title, description and tags through the YouTube API.</li>
+<li>Keeps a list on the owner's computer of what it has uploaded, so nothing goes up twice.</li>
+</ul>
+<p>Only the channel's owner uses it. It is not offered to the public and has no accounts to sign up for.</p>
+<footer class="mute"><a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
